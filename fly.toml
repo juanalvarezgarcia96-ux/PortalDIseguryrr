@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for portaldiseguridseguro on 2026-12-03T22:52:50Z
+# fly.toml app configuration file generated for portaldiseguryrr on 2026-12-04T18:14:00Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'portaldiseguridseguro'
-primary_region = 'gru'
+app = 'portaldiseguryrr'
+primary_region = 'iad'
 
 [build]
 [http_service]
@@ -16,6 +16,6 @@ primary_region = 'gru'
   processes = ['app']
 
 [[vm]]
-  memory = '1gb'
+  memory = '256mb'
   cpu_kind = 'shared'
   cpus = 1
